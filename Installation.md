@@ -25,7 +25,7 @@ scoop install https://gist.githubusercontent.com/ankddev/f6314b552aa021f676fc999
 ```
 Note, that it uses [manifest, published only as GitHub Gist.](https://gist.github.com/ankddev/f6314b552aa021f676fc999ec697f833)
 ### From DEB package (Debian-based Linux)
-You can download .deb package from [releases](https://github.com/ankddev/envfetch/releases) and thhen execute:
+You can download .deb package from [releases](https://github.com/ankddev/envfetch/releases) and then execute:
 ```sh
 sudo dpkg -i <deb-package>
 ```
